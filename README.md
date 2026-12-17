@@ -1,4 +1,4 @@
-<h1 align="center">嗨,我是 Tzu-Min Liao(廖子閔)👋</h1>
+<h1 align="center">嗨，我是 Tzu-Min Liao（廖子閔）👋</h1>
 
 <p align="center">
   <a href="mailto:f74124765@gs.ncku.edu.tw"><img src="https://img.shields.io/badge/Email-f74124765%40gs.ncku.edu.tw-d14836?style=flat-square&logo=gmail&logoColor=white"></a>
@@ -6,59 +6,77 @@
   <img src="https://img.shields.io/badge/台南-台灣-1f6feb?style=flat-square&logo=googlemaps&logoColor=white">
 </p>
 
-> 國立成功大學資工系大學部(特殊選才入學,排名 3,預計 2027 年 6 月畢業)。
-> 主攻**高併發分散式系統**、**非阻塞反應式後端**、與 **AI 整合平台** — 通常一端 Kotlin + Spring Boot,另一端 Python。
+> 國立成功大學資訊工程學系大學部（特殊選才入學，排名第 3，預計 2027 年 6 月畢業）。
+> 專注於**系統架構**、**後端開發**與**資料密集型分析**，有整合 AI 應用、以及和工業設計與工程團隊跨域合作的經驗。
 
 ---
 
-### 🧭 目前專注的方向
+### 🧭 目前在做的事
 
-- **系統架構與後端**:Reactive Pipeline(Spring WebFlux + Virtual Threads)、事件驅動訊息(Kafka / RabbitMQ)、儲存層(PostgreSQL、TimescaleDB、Elasticsearch、Redis)。
-- **AI 整合**:Hybrid Search(BM25 + 向量)、Multi-Agent System + RAG、LLM 內容生成(Gemini、Ollama)。
-- **全端交付**:原生 Android(Jetpack Compose)、React 19 / TypeScript 前端、自架 k3s + GitHub Actions CI/CD。
+- **系統架構與後端**：事件驅動架構（Kafka / RabbitMQ）、Spring Boot / Ktor / FastAPI 服務、PostgreSQL、TimescaleDB、Elasticsearch、Redis 儲存層。
+- **AI 整合**：混合檢索（Hybrid Search）、LLM 資料前處理管線、以 Kafka 串接的 Multi-Agent 服務。
+- **資料分析**：大規模叢集追蹤資料的網路建模、稀疏矩陣運算與社群偵測。
+- **實務系統交付**：替成大系所開發 ERP、公開網站與科學計算前端。
 
 ---
 
 ### 🛠 技術棧
 
-**語言** — Kotlin · Python · Java · C / C++
-**框架** — Spring Boot · Ktor · Django · FastAPI · Android SDK · KMP · React
-**資料層** — PostgreSQL · TimescaleDB · Elasticsearch · Redis
-**基礎設施** — Kubernetes(k3s)· Kafka · RabbitMQ · gRPC · Docker · Linux · Git
+**語言** — Kotlin · Python · Java · C / C++ · TypeScript
+**框架** — Spring Boot · React · Django · FastAPI · Ktor · Android SDK · KMP
+**資料庫與搜尋** — PostgreSQL · TimescaleDB · Elasticsearch · Redis
+**基礎設施** — Kubernetes · Kafka · RabbitMQ · gRPC · Docker · Linux · Git
+
+---
+
+### 💼 經歷
+
+#### 🛠 成大機械系機械工廠 — 學生軟體開發（專案制兼任）*（進行中）*
+開發公開網站與內部 ERP，涵蓋權限、案件、工作項目與財務紀錄；完成 **193 筆案件、503 筆交易、116 筆分潤紀錄** 的資料遷移，**179 項自動化檢查**全數通過。
+
+#### 🛩 成大航太系 — 約聘軟體開發（AEPH）*（進行中）*
+> `React` · `TypeScript` · `YAML`
+
+替 AEPH（Anisotropic Elastic Plates – Hwu）打造 YAML 驅動的材料與控制參數表單；實作輸入檔序列化、預覽與 ZIP 匯出，銜接既有的 MATLAB 計算流程。
+
+#### 🔬 國家高速網路與計算中心（NCHC）— 軟體工程實習生 *（2025/07 – 2025/08）*
+> `Kotlin` · `Spring Boot` · `Elasticsearch` · `PostgreSQL` · `Redis` · `RabbitMQ`
+
+- 分析 LLM 資料前處理管線並比較 prefiltering 效能：Task 0 執行時間 **80s → 32s**，端到端腳本執行時間縮短 **15.6%**。
+- 設計 [HybridSearch-ES](https://github.com/killin0415/KSBSearch) 架構，支援混合檢索與非同步匯出。
 
 ---
 
 ### 🚀 主要專案
 
-#### 🏛 [memoir](https://github.com/killin0415/memoir) — 外國旅客文化體驗平台 *(預計 2026/06)*
-> `Kotlin` · `Spring Boot` · `Jetpack Compose` · `Python` · `Gemini API` · `PostgreSQL` · `Redis` · `Kubernetes`
+#### 🚦 [smart-traffic-system](https://github.com/killin0415/smart-traffic-system) — 智慧交通導航與對話系統 *（2026/06）*
+> `Kotlin` · `Spring Boot` · `FastAPI` · `React` · `Kafka` · `PostGIS` · `TimescaleDB` · `Redis` · `Docker`
 
-多端平台(Android / Kiosk Web / Admin CMS),重新設計外國旅客理解台灣文化的方式 — 台南試點。核心是故事導向的 **「Suggested Shot / Why Special / Memory Prompt」Heritage Exploration Mission**、抵達古蹟的 geofence 觸發、以及由 Gemini(Ollama fallback)生成的旅程敘事。部署於自架 k3s 叢集,搭配 Prometheus + Grafana + Loki + GlitchTip 的觀測棧。
+整合 React 地圖與聊天介面、Spring Boot API，以及透過 Kafka 串接的 FastAPI agents；在 OpenStreetMap 路網上實作結合即時車流權重的 **A\* 路徑規劃**，並提供測速照相與停車資訊。
 
-#### 🚦 [smart-traffic-system](https://github.com/killin0415/smart-traffic-system) — Multi-Agent 智慧交通導航與對話平台 *(預計 2026/06)*
-> `Spring Boot` · `Kafka` · `TimescaleDB` · `Redis` · `gRPC` · `YOLO` · `MAS`
+#### 🌐 [network-project](https://github.com/killin0415/network-project) — Google 叢集 Job–Machine 二部網路分析 *（2026/07）*
+> `Python` · `BigQuery` · `NetworkX` · `pandas` · `SciPy` · `Jupyter`
 
-事件驅動的 Multi-Agent System,結合 **YOLO CCTV 視覺** 與 **RAG**,提供即時車流預測與可解釋的路線推薦。Kafka 串流管線將 YOLO 偵測事件寫入 TimescaleDB,支援毫秒級 LLM 查詢;gRPC + Redis 分散式鎖避免壅塞高峰時的重複路徑運算。
+以 Google ClusterData 2019 建立 **500 萬條** job–machine 關係的二部網路；透過稀疏矩陣投影與 Louvain 社群偵測，辨識出三大機器社群，合計涵蓋 **98.89%** 的機器。
 
-#### 🔬 [KSBSearch](https://github.com/killin0415/KSBSearch) — HybridSearch-ES(NCHC 實習原型)*(2025/07 – 2025/08)*
-> `Kotlin` · `Spring Boot 3 (WebFlux)` · `Elasticsearch` · `PostgreSQL` · `Redis` · `RabbitMQ`
+#### 🏛 [memoir](https://github.com/killin0415/memoir) — 外國旅客文化體驗 App *（2026/06）*
+> `Kotlin` · `Spring Boot` · `Jetpack Compose` · `PostgreSQL` · `Redis` · `Gemini API`
 
-為 LLM 微調工作流打造的高併發分散式檢索系統 — 管理 **5,000 萬+ 筆紀錄**,P95 查詢延遲 **< 600ms**。以 WebFlux + Virtual Threads 構築非阻塞反應式後端,Elasticsearch 提供 BM25 / 向量混合檢索,並支援串流式 ZIP/TAR 壓縮、RabbitMQ 非同步任務處理。
+負責系統架構、資料庫與 API 開發，以及 App 互動整合；和工業設計系同學合作，把 persona、旅程地圖與分鏡轉成產品需求。台南試點，核心是故事導向的 Heritage Exploration Mission 與 AI 生成的旅程敘事。
 
-#### 🛩 [AEPH Web Interface](https://github.com/killin0415/AEPH_frontend) — NCKU 航太系合作 *(進行中)*
-> `React 19` · `TypeScript` · `Vite` · `Tailwind CSS` · `YAML`
-
-為 **AEPH(Anisotropic Elastic Plates – Hwu)** 這套處理異向性彈性與邊界元素分析的 Matlab 舊版求解器打造現代化 Web 前端。以 YAML 驅動的動態表單引擎渲染材料屬性編輯器(彈性 / 熱 / 壓電 / 黏彈);序列化層將 UI 狀態轉成 Matlab 求解器要求的嚴格位置式文字格式。
+#### 🧪 其他近期專案
+- [fxts](https://github.com/killin0415/fxts) — Go 寫的保證金交易模擬後端（Kafka / Pulsar、PostgreSQL）
+- [TicketSystem](https://github.com/killin0415/TicketSystem) — 用 Go 練習大規模售票系統架構
 
 ---
 
-### 🏆 獎項與經歷
+### 🏆 獎項與活動
 
-- 🥉 **銅牌**,2023 ICPC Asia Taoyuan Regional Contest
-- 🏅 **前 5 名**,g0v 公民科技獎助金 Demo Day 2021-22(學習夥伴媒合 — Django + Discord Bot)
-- 📊 **157 / 743 名**,AI Cup 2022 Spring
-- 👨‍🏫 **教學助理**,《Linux 系統管理與開源軟體》,NCKU(2024/09 – 2025/01)
-- 🧑‍💻 **軟體工程實習生**,國家高速網路與計算中心(NCHC),2025/07 – 2025/08
+- 🥈 **銀牌**，2023 ICPC TOPC（Taiwan Online Programming Contest）
+- 🏅 **High Honors**，2023 ICPC Asia Taoyuan Regional Contest
+- 🏅 **前 5 名**，g0v 公民科技獎助金 Demo Day 2021–22（學習夥伴媒合）
+- 📊 **157 / 743 名**，AI Cup 2022 Spring
+- 👨‍🏫 **教學助理**，《Linux 系統管理與開源軟體》，NCKU（2024/09 – 2025/01）
 - 🎯 參與 — SITCON Hackathon 2024 · 聯發科 Future Star · PAIA 冬令營助教
 
 ---
